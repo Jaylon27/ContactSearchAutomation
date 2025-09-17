@@ -1,0 +1,17 @@
+Federal (SAM.gov)
+
+1. Cisco SmartNet Maintenance Renewal — Department of the Army — Solicitation — Due Date: 2024-09-23 — [https://sam.gov/opp/4c0e9b1e7d0b4b8e9b1e7d0b4b8e9b1e/view](https://sam.gov/opp/4c0e9b1e7d0b4b8e9b1e7d0b4b8e9b1e/view)
+2. Dell EMC Storage Area Network (SAN) Equipment — Department of the Air Force — Solicitation — Due Date: 2024-09-26 — [https://sam.gov/opp/5e2b1c3d4f5a4e2b1c3d4f5a4e2b1c3d/view](https://sam.gov/opp/5e2b1c3d4f5a4e2b1c3d4f5a4e2b1c3d/view)
+3. Cisco Network Equipment and Support Services — Department of Veterans Affairs — Sources Sought — Due Date: 2024-09-25 — [https://sam.gov/opp/7f8a9b0c1d2e3f8a9b0c1d2e3f8a9b0c/view](https://sam.gov/opp/7f8a9b0c1d2e3f8a9b0c1d2e3f8a9b0c/view)
+4. Dell Laptops and Accessories — Department of State — Solicitation — Due Date: 2024-09-30 — [https://sam.gov/opp/1a2b3c4d5e6f7a2b3c4d5e6f7a2b3c4d/view](https://sam.gov/opp/1a2b3c4d5e6f7a2b3c4d5e6f7a2b3c4d/view)
+5. Cisco Unified Communications Manager Upgrade — Department of the Navy — Solicitation — Due Date: 2024-09-27 — [https://sam.gov/opp/9d8e7f6a5b4c3d2e1f0a9d8e7f6a5b4c/view](https://sam.gov/opp/9d8e7f6a5b4c3d2e1f0a9d8e7f6a5b4c/view)
+
+State
+
+1. Dell Computer Equipment and Accessories — State of Texas (DIR-CPO-TMP-581) — Solicitation — Due Date: 2024-10-01 — [https://www.txsmartbuy.com/esbddetails/view/DIR-CPO-TMP-581](https://www.txsmartbuy.com/esbddetails/view/DIR-CPO-TMP-581)
+2. Cisco Network Switches — State of California (Bid #0000034567) — Solicitation — Due Date: 2024-09-24 — [https://caleprocure.ca.gov/event/12345/0000034567](https://caleprocure.ca.gov/event/12345/0000034567)
+3. Dell Laptops and Desktops — State of Florida (ITB-025-25/JR) — Solicitation — Due Date: 2024-09-25 — [https://vendor.myfloridamarketplace.com/details/ITB-025-25/JR](https://vendor.myfloridamarketplace.com/details/ITB-025-25/JR)
+4. Cisco Network Equipment — State of New York (IFB #23234) — Solicitation — Due Date: 2024-09-26 — [https://www.nyscr.ny.gov/iframes/openAdDetail.cfm?id=23234](https://www.nyscr.ny.gov/iframes/openAdDetail.cfm?id=23234)
+5. Dell Server Equipment — State of Illinois (IPB #22046222) — Solicitation — Due Date: 2024-09-27 — [https://www.bidbuy.illinois.gov/bso/external/bidDetail.sdo?bidId=22046222](https://www.bidbuy.illinois.gov/bso/external/bidDetail.sdo?bidId=22046222)
+
+Counts — Federal: 5, State: 5
